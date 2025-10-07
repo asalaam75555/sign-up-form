@@ -7,8 +7,87 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>  
-    <p>this is some random text </p>
-    <p>Photo by <a href="https://unsplash.com/@haliewestphoto?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
-      </p>
+    <div class="image-div">
+        <div class="odin-logo-div">
+            <div class="odin-logo-background"> 
+                <div class="odin-logo-image">
+                    <img class="odin-logo"
+                    src="https://cdn.statically.io/gh/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/odin-lined.png"
+                    alt="odin's logo">
+                </div>
+                <span class="odin-logo-text"><p>ODIN</p></span>
+            </div>
+        </div>
+        <div class="credit-to-the-photographer">
+            <p>Photo by 
+            <a href="https://unsplash.com/@haliewestphoto?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">
+            Halie West
+            </a> 
+            on 
+            <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">
+            Unsplash
+            </a></p>
+        </div>
+    </div>
+    <div class="info-div">
+        <section class="heading-section">
+            <div class="heading-content-div">
+                <h3>This is not a real online service! you know you need something like this in your 
+                life to help you realize your deepest dreams. Sign up <em>now</em> to get started.</h3>
+                <h3>you <em>know</em> you want to.</h3>
+            </div>
+        </section>
+        <section class="form-section">
+            <h3>Let's do this!</h3>
+            <form id="form-controls" action="" method="">
+                <div class="indiviual-control-div">
+                    <label for="first-name">
+                        FIRST NAME
+                    </label>
+                    <input id="first-name" type="text">
+                </div>
+                <div class="indiviual-control-div">
+                    <label for="last-name">
+                        LAST NAME
+                    </label>
+                    <input id="last-name" type="text">
+                </div>
+                <div class="indiviual-control-div">
+                    <label for="email">
+                        EMAIL
+                    </label>
+                    <input id="email" type="email">
+                </div>
+                <div class="indiviual-control-div">
+                    <label for="phone-number">
+                        PHONE NUMBER
+                    </label>
+                    <input id="phone-number" type="tel">
+                </div>
+                <div class="indiviual-control-div">
+                    <label for="password">
+                        PASSWORD
+                    </label>
+                    <input id="password" type="password" required>
+                </div>
+                <div class="indiviual-control-div">
+                    <label for="confirm-password">
+                        CONFIRM PASSWORD
+                    </label>
+                    <input id="confirm-password" type="password" required>
+                </div>
+            </form>
+        </section> 
+        <section class="create-account-section">
+            <div class="button-div">
+                <button>
+                    Create Account
+                </button>
+            </div>
+            <div class="login-div">
+                <p>Already have an account? <span class="login">Log in</span></p>
+            </div>
+        </section>
+    </div>
 </body>
 </html>
